@@ -1,0 +1,84 @@
+
+/* DENIM STORE - CUSTOM CSS */
+
+body {
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+.login-box {
+    width: 400px;
+    max-width: 95%;
+}
+
+.login-logo h2 {
+    font-weight: 700;
+}
+
+.card {
+    border-radius: 8px;
+}
+
+.small-box {
+    border-radius: 8px;
+}
+
+.sidebar-brand .brand-link {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.app-footer {
+    font-size: 14px;
+}
+
+/* WARNA TULISAN TABEL DENIM STORE */
+.app-main .table,
+.app-main .table th,
+.app-main .table td,
+.app-main .table tbody tr,
+.app-main .table thead tr {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+}
+
+.app-main .table thead th {
+    background-color: #f4f6f9 !important;
+    font-weight: 700;
+}
+
+/* Warna tulisan konten halaman */
+.app-main .pesanan-container,
+.app-main .pesanan-container h4,
+.app-main .pesanan-container h5,
+.app-main .pesanan-container p,
+.app-main .pesanan-container .card-title {
+    color: #000000 !important;
+}
+
+.btn-primary {
+    background-color: #23445c;
+    border-color: #23445c;
+}
+
+.btn-primary:hover {
+    background-color: #172f42;
+    border-color: #172f42;
+}
+
+.denim-title {
+    font-weight: bold;
+    color: #23445c;
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 576px) {
+    .login-box {
+        width: 95%;
+    }
+}
